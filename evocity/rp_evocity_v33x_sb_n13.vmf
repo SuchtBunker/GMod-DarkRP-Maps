@@ -93,6 +93,124 @@ world
 	"skyname" "mpa104"
 	solid
 	{
+		"id" "730162"
+		side
+		{
+			"id" "71610"
+			"plane" "(-640 -4742 64) (-640 -4230 64) (-384 -4230 64)"
+			vertices_plus
+			{
+				"v" "-640 -4742 64"
+				"v" "-640 -4230 64"
+				"v" "-384 -4230 64"
+				"v" "-384 -4742 64"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 -24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "71609"
+			"plane" "(-640 -4230 -64) (-640 -4742 -64) (-384 -4742 -64)"
+			vertices_plus
+			{
+				"v" "-640 -4230 -64"
+				"v" "-640 -4742 -64"
+				"v" "-384 -4742 -64"
+				"v" "-384 -4230 -64"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 -24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "71608"
+			"plane" "(-640 -4742 -64) (-640 -4230 -64) (-640 -4230 64)"
+			vertices_plus
+			{
+				"v" "-640 -4742 -64"
+				"v" "-640 -4230 -64"
+				"v" "-640 -4230 64"
+				"v" "-640 -4742 64"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 24] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "71607"
+			"plane" "(-384 -4230 -64) (-384 -4742 -64) (-384 -4742 64)"
+			vertices_plus
+			{
+				"v" "-384 -4230 -64"
+				"v" "-384 -4742 -64"
+				"v" "-384 -4742 64"
+				"v" "-384 -4230 64"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 24] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "71606"
+			"plane" "(-640 -4230 -64) (-384 -4230 -64) (-384 -4230 64)"
+			vertices_plus
+			{
+				"v" "-640 -4230 -64"
+				"v" "-384 -4230 -64"
+				"v" "-384 -4230 64"
+				"v" "-640 -4230 64"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "71605"
+			"plane" "(-384 -4742 -64) (-640 -4742 -64) (-640 -4742 64)"
+			vertices_plus
+			{
+				"v" "-384 -4742 -64"
+				"v" "-640 -4742 -64"
+				"v" "-640 -4742 64"
+				"v" "-384 -4742 64"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 208 117"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
 		"id" "154"
 		side
 		{
